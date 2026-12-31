@@ -1,6 +1,6 @@
-# Recreativos Bilma
+# Zzombie
 
-Página de juegos de Bilma, publicada con GitHub Pages. La portada (`index.html`) muestra los juegos en cuadritos; al pulsar uno se abre el juego en la misma web.
+Página de juegos Zzombie, publicada con GitHub Pages. La portada (`index.html`) muestra los juegos en cuadritos; al pulsar uno se abre el juego en la misma web.
 
 ## Juegos
 

@@ -1,10 +1,10 @@
-# Zzombie
+# Project Splash
 
-Página de juegos Zzombie, publicada con GitHub Pages. La portada (`index.html`) muestra los juegos en cuadritos; al pulsar uno se abre el juego en la misma web.
+Página de juegos Project Splash, publicada con GitHub Pages. La portada (`index.html`) muestra los juegos en cuadritos; al pulsar uno se abre el juego en la misma web.
 
 ## Juegos
 
-- **Pueblo Muerto** — `pueblo-muerto/index.html`. Shooter en primera persona contra zombis, para PC con teclado y ratón.
+- **Zzombie** — `pueblo-muerto/index.html`. Shooter en primera persona contra zombis, para PC con teclado y ratón.
 
 ## Cómo añadir un juego nuevo
 
